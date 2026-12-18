@@ -43,4 +43,4 @@ Every layout has the same arrangement:
 
 ## Licence
 
-CC-BY-4.0, as this repository. By Sharique-Hassan-Malik.
+CC-BY-4.0, as this repository. By Sharique Hassan Malik.
