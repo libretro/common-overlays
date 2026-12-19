@@ -1,6 +1,6 @@
 # clean-outline
 
-Outline-style touch gamepads for phones: dark translucent buttons with a white outline,
+Outline-style touch gamepads for phones: see-through buttons with a white outline and label,
 one layout per system, each with a portrait and a landscape page that RetroArch's
 auto-rotate switches between.
 
